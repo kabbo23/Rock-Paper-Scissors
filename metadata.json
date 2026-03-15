@@ -1,0 +1,5 @@
+{
+  "name": "ASCII Rock Paper Scissors",
+  "description": "A web-based Rock, Paper, Scissors game featuring classic ASCII art, ready to be hosted on GitHub Pages.",
+  "requestFramePermissions": []
+}
